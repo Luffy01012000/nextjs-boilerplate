@@ -38,6 +38,8 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.4",
+    "@commitlint/cli": "^21.1.0",
+    "@commitlint/config-conventional": "^21.1.0",
     "@storybook/nextjs": "10.2.13",
     "@storybook/react": "10.2.13",
     "@tailwindcss/postcss": "4.2.1",
